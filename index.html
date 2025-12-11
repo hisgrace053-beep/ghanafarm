@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feed Ghana Poultry Farm</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Poppins", sans-serif; background: #f4f7f5; color: #222; }
+
+  /* HEADER */
+  header { 
+    background: #0c6d2e; 
+    padding: 18px; 
+    text-align: center; 
+    color: white;
+    position: relative;
+  }
+  .ghana-flag { 
+    position: absolute; 
+    right: 12px; 
+    top: 12px; 
+    width: 60px; 
+  }
+
+  /* HERO SECTION */
+  .hero {
+    background: url('https://images.unsplash.com/photo-1517959105821-eaf2591984c7?w=1600&q=80') center/cover no-repeat;
+    height: 330px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+  }
+  .hero h1 { font-size: 33px; font-weight: 700; text-shadow: 0 3px 6px rgba(0,0,0,0.4); }
+  .hero p { margin-top: 10px; font-size: 17px; text-shadow: 0 2px 5px rgba(0,0,0,0.4); }
+
+  /* CONTAINER */
+  .container { max-width: 1100px; margin: 25px auto; padding: 15px; }
+
+  h2 { color: #0c6d2e; margin-bottom: 12px; }
+
+  /* PRODUCT GRID */
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+    transition: 0.3s;
+  }
+  .card:hover { transform: translateY(-6px); }
+
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .card-body { padding: 15px; }
+  .card-body h3 { color: #0c6d2e; margin-bottom: 8px; }
+  .card-body p { font-weight: 600; font-size: 17px; }
+
+  /* ORDER BOX */
+  .order-box {
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+  }
+  .order-box ul { margin-left: 18px; line-height: 1.7; }
+
+  /* MAP */
+  .map { 
+    width: 100%; 
+    height: 330px; 
+    border-radius: 12px; 
+    overflow: hidden; 
+    margin-top: 20px; 
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+  }
+
+  /* WHATSAPP BUTTON */
+  .whatsapp-btn {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 25px auto;
+    background: #25D366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: #555;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Feed Ghana Poultry Farm</h1>
+  <img class="ghana-flag" src="https://upload.wikimedia.org/wikipedia/commons/1/19/Flag_of_Ghana.svg">
+</header>
+
+<!-- HERO SECTION -->
+<div class="hero">
+  <div>
+    <h1>Fresh Poultry Eggs Delivered to You</h1>
+    <p>Clean • Healthy • Affordable • Reliable Supply</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- PRODUCTS -->
+  <h2>Available Egg Sizes</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1587486913049-1cf80f468f9a?w=800&q=80">
+      <div class="card-body">
+        <h3>Small</h3>
+        <p>¢31 per crate</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1587486913049-1cf80f468f9a?w=800&q=80">
+      <div class="card-body">
+        <h3>Medium</h3>
+        <p>¢33 per crate</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517959105821-eaf2591984c7?w=800&q=80">
+      <div class="card-body">
+        <h3>Large</h3>
+        <p>¢35 per crate</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507812986961-1475f1b8a43f?w=800&q=80">
+      <div class="card-body">
+        <h3>Jumbo</h3>
+        <p>¢38 per crate</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1574784276402-1ec86d07ba44?w=800&q=80">
+      <div class="card-body">
+        <h3>Double Yolk</h3>
+        <p>¢41 per crate</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ORDER INFO -->
+  <div class="order-box">
+    <h2>Order & Delivery Information</h2>
+    <ul>
+      <li>📦 Delivery every <strong>2 days</strong></li>
+      <li>💰 Existing customers: <strong>Payment on delivery</strong></li>
+      <li>🆕 New customers: <strong>Payment before delivery</strong></li>
+      <li>🚚 Fast delivery within all major zones</li>
+    </ul>
+  </div>
+
+  <!-- MAP -->
+  <h2 style="margin-top:25px;">Find Us</h2>
+  <div class="map">
+    <iframe width="100%" height="100%" frameborder="0" 
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-0.858083%2C9.214453%2C-0.838083%2C9.234453&layer=mapnik&marker=9.224453,-0.848083">
+    </iframe>
+  </div>
+
+  <!-- WHATSAPP -->
+  <a class="whatsapp-btn" target="_blank" href="https://wa.me/233202873382">Chat & Order on WhatsApp</a>
+
+</div>
+
+<footer>
+  © 2025 Feed Ghana Poultry Farm — 0202873382
+</footer>
+
+</body>
+</html>
